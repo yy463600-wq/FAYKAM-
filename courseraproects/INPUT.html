@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>input type</title>
+    <style>
+        body{
+            height: 100vh;
+            background-color: rgba(245, 222, 179, 0.783);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        div{
+            margin: .5rem;
+        }
+        .select, .dob{
+            position: relative;
+            background-color: rgba(0, 0, 0, 0.267);
+            color: blue;
+             transition: 2s;
+            border-radius: 10px;
+            padding: .5rem;
+        }
+        .opt{ 
+            position: absolute;
+            top: 2rem;
+            bottom: 2rem;
+            background-color: rgba(0, 0, 0, 0.324);
+            color: brown;
+            border-radius: 10px;
+           
+        }
+        .temp{
+            height: 2rem;
+            width: 90%;
+            border-radius: 10px;
+            border: 2px solid transparent;
+        }
+    </style>
+</head>
+<body>
+    <div>
+         <label for="">course</label>
+    <select name="now" id="" class="select">
+        <option value="dog" class="opt">selsct your course</option>
+        <option value="goat" class="opt"> now</option>
+        <option value="" class="opt"> then</option>
+        <option value="" class="opt">what are you asking</option>
+    </select>
+    </div>
+    <div>
+         <button onclick="check('now')">click now</button>
+    <input type="button" value="click me"  onclick="alert( 'whtakhdfg' )">
+    </div>
+    <div>
+           <label for="dob">Date of birth</label>
+    <input type="date" id="dob" class="dob">
+    </div>
+    <div class="temp" id="temp"></div>
+  <script src="javasscript.js"></script>
+</body>
+</html>

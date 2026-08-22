@@ -1,0 +1,107 @@
+body{
+    background: var(--body-bg);
+}
+:root{
+    --body-bg: #f5deb3;
+    --nav-bg: #2b2118;
+    --article-bg: #fff8e7;
+    --footer-bg: #1c1510;
+    --gold: #c9a227;
+    --text-dark: #332820;
+}
+header > img {
+    display: block;
+    margin-left: auto;
+   margin-right: auto;
+}
+img:hover {
+    transform: rotateY(360deg);
+    transition: 1s ease-in-out;
+}
+nav ul {
+    list-style: none;
+    text-align: center;
+    background-color: var(--nav-bg);
+    padding: 1rem;
+    margin: 2rem;
+     border-radius: 10px;
+}
+ li {
+    display: inline-block;
+}
+li:hover {
+    transform: translateY(10%) scale(1.1);
+    transition: 1s;
+    color: var(--gold);
+}
+a {
+    display: flex;
+    font-size: 1.2rem;
+    font-weight: 700;
+    text-decoration: none;
+     color: maroon;
+      padding: 0 1rem;
+      justify-content: center;
+      text-align: center;
+}
+a:hover {
+    color: var(--gold);
+    transition: 1s;
+}
+section{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+article{
+    flex: 1;
+    background-color: var(--article-bg);
+    margin: 1rem;
+    padding: 1rem;
+    border-radius: 10px;
+    justify-content: center;
+    border: 2px solid gray;
+}
+article:hover {
+    transform: translateZ(2%);
+    transition: 1s;
+    box-shadow: 10px 10px 20px gray;
+}
+h1, h2, p {
+    color: var(--text-dark);
+    text-align: center;
+}
+footer {
+    display: flex;
+     background-color: maroon;
+     margin: 1rem;
+     padding: 1rem;
+     border-radius: 10px;
+}
+footer div {
+    flex: 1;
+}
+.mangata, .copy-rights {
+    color: var(--gold);
+    font-weight: 700;
+}
+.mangata {
+    font-size: 1.3rem;
+    animation: spin 2s ease-in-out infinite;
+}
+@keyframes spin { 
+    to{ transform: rotateY(1turn); }
+}
+.mangata:hover {
+    transform: scale(1.1);
+    transition: 1s;
+    animation-play-state: paused;
+}
+@media (max-width:768px) {
+    body{
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+}
